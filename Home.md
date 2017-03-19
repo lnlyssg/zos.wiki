@@ -1,1 +1,1 @@
-Welcome to the zos wiki!
+[Cracking RACF passwords with hashcat](https://github.com/jaytay79/zos/wiki/hashcat-commands-for-RACF-passwords)
