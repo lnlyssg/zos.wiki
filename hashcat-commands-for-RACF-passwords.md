@@ -1,4 +1,4 @@
-Start [here](https://mainframed767.tumblr.com/post/43072129477/how-to-copy-the-racf-database-off-the-mainframe) for the initial steps. You then have two options to get the hashes into hashcat format `$racf$*QWERTY1*5AA70358A9C369E0` rather than John the Ripper format `TESTID:$QWERTY1$*QWERTY1*5AA70358A9C369E0`:
+Start [here](https://mainframed767.tumblr.com/post/43072129477/how-to-copy-the-racf-database-off-the-mainframe) for the initial steps. You then have two options to get the hashes into the hashcat format of `$racf$*QWERTY1*5AA70358A9C369E0` rather than the John the Ripper format of `TESTID:$QWERTY1$*QWERTY1*5AA70358A9C369E0`:
 
 1. After running racf2john use a regex Find/Replace in Notepad++/BBEdit etc. of `^[^:]*:` and replace with nothing (or use grep and sed from a terminal!)
 
@@ -6,7 +6,7 @@ Start [here](https://mainframed767.tumblr.com/post/43072129477/how-to-copy-the-r
 
 Install hashcat and a dictionary file. If MIXEDCASE is not enabled on the system in question then for added cracking speed I would recommend an all uppercase dictionary with words no longer than 8 characters.   
 
-The below assume basic knowledge of hashcat as well as having copied my [racf.rule](https://github.com/jaytay79/zos/blob/master/racf.rule) file to the rules subdirectory of hashcat. The command format below is from macOS, for Windows substitue `./hashcat` with `hashcat64.exe` and swap any `/` characters for a `\`  
+The below assumes basic knowledge of hashcat as well as having copied my [racf.rule](https://github.com/jaytay79/zos/blob/master/racf.rule) file to the rules subdirectory of hashcat. The command format below is from macOS, for Windows substitue `./hashcat` with `hashcat64.exe` and swap any `/` characters for a `\`  
 
 
 
