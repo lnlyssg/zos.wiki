@@ -18,7 +18,7 @@ The below assumes basic knowledge of hashcat as well as having copied my [racf.r
 
 
 ### Brute force 8 character passwords using uppercase, digits and national characters
-`./hashcat -m 8500 hashes.txt  -a 3 -1 ?u?d@#£ ?1?1?1?1?1?1?1?1`
+`./hashcat -m 8500 hashes.txt  -a 3 -1 ?u?d@#£ ?1?1?1?1?1?1?1?1`  
 replace `@#£` with your own national characters as approrpriate e.g. `$` for `£`, `§` for `@` etc.
 
 ##### OA43999 version of the above:
