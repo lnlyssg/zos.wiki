@@ -1,12 +1,12 @@
-Start [here](https://mainframed767.tumblr.com/post/43072129477/how-to-copy-the-racf-database-off-the-mainframe) for the initial steps. You then have two options to get the hashes into the hashcat format of `$racf$*QWERTY1*5AA70358A9C369E0` rather than the John the Ripper format of `TESTID:$QWERTY1$*QWERTY1*5AA70358A9C369E0`:
+Start [here](https://mainframed767.tumblr.com/post/43072129477/how-to-copy-the-racf-database-off-the-mainframe) for the initial steps. You then have two options to get the hashes into the hashcat format of `$racf$*QWERTY1*5AA70358A9C369E0` rather than the John the Ripper format of `QWERTY1:$QWERTY1$*QWERTY1*5AA70358A9C369E0`:
 
-1. After running racf2john use a regex Find/Replace in Notepad++/BBEdit etc. of `^[^:]*:` and replace with nothing (or use grep and sed from a terminal!)
+1. After running racf2john use a regex Find/Replace in Notepad++/BBEdit etc. of `^[^:]*:` and replace with nothing (or use grep and sed from a terminal if you prefer)
 
 2. If running Windows, use [Nigel Pentland's racfsnow](http://racfsnow.co.uk) which will, as well as crack passwords, also write the hashes out in both hashcat and John the Ripper output.  
 
-Install hashcat and a dictionary file. If MIXEDCASE is not enabled on the system in question then for added cracking speed I would recommend an all uppercase dictionary with words no longer than 8 characters.   
+Install hashcat and a dictionary file. If MIXEDCASE is not enabled on the system in question then for added cracking speed I would recommend an all uppercase dictionary with words no longer than 8 characters.  
 
-The below assumes basic knowledge of hashcat as well as having copied my [racf.rule](https://github.com/jaytay79/zos/blob/master/racf.rule) file to the rules subdirectory of hashcat. The command format below is from macOS, for Windows substitue `./hashcat` with `hashcat64.exe` and swap any `/` characters for a `\`  
+The below assumes basic knowledge of hashcat as well as having copied my [racf.rule](https://github.com/jaytay79/zos/blob/master/racf.rule) file to the rules subdirectory of hashcat. The command format below is for macOS/Unix, for Windows substitue `./hashcat` with `hashcat64.exe` and swap any `/` characters for a `\`  
 
 
 
@@ -17,7 +17,7 @@ The below assumes basic knowledge of hashcat as well as having copied my [racf.r
 `./hashcat -m 8500 hahses.txt -r rules/racf.rule dictionary.txt`
 
 
-### Brute force 8 character passwords using uppercase, digits and national characters
+### Mask attack for 8 character passwords using uppercase, digits and national characters
 `./hashcat -m 8500 hashes.txt  -a 3 -1 ?u?d@#£ ?1?1?1?1?1?1?1?1`  
 replace `@#£` with your own national characters as approrpriate e.g. `$` for `£`, `§` for `@` etc.
 
