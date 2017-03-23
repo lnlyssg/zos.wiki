@@ -1,4 +1,7 @@
-With thanks to [Dhiru Kholia](https://github.com/kholia) who was able to tidy up the "mystery" [racf_debug.c program](https://gist.github.com/anonymous/848a5219560b18989fcf878e1df034d2) it is possible to extract all old passwords for IDs from a RACF database:
+With thanks to [Dhiru Kholia](https://github.com/kholia) who was able to tidy up the "mystery" [racf_debug.c program](https://gist.github.com/anonymous/848a5219560b18989fcf878e1df034d2) it is possible to extract all old passwords for IDs from a RACF database.  
+
+Q: Why would you want the old hashes?  
+A: Why not? 😃 Apart from idle curiosity, a genuine use would be to track password patterns used which could allow you to predict future passwords for an ID  
 
 1. Save the [code](https://github.com/jaytay79/zos/blob/master/racf_debug_cleanup.c) to your PC (or clone the repo if you prefer)   
 
