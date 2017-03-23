@@ -1,6 +1,6 @@
 With thanks to [Dhiru Kholia](https://github.com/kholia) who was able to tidy up the "mystery" [racf_debug.c program](https://gist.github.com/anonymous/848a5219560b18989fcf878e1df034d2) it is possible to extract all old passwords for IDs from a RACF database:
 
-1. Save the [code](https://github.com/jaytay79/zos/blob/master/racf_debug_cleanup.c)  
+1. Save the [code](https://github.com/jaytay79/zos/blob/master/racf_debug_cleanup.c) to your PC (or clone the repo if you prefer)   
 
 2. On a Unix-like system, compile and run it (if using macOS you will need to have Xcode and the command line tools installed to use gcc): `gcc racf-debug-cleanup.c -o racf-debug-cleanup; ./racf-debug-cleanup
 SYS1.RACFDB  | grep '\$racf' > hashes.txt`  
