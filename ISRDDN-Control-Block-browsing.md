@@ -2,7 +2,7 @@
 
 2. Copy the data from [MVS Control Blocks.txt](https://github.com/jaytay79/zos/blob/master/MVS%20Control%20Blocks.txt) into `yourid.ISRDDN.CB`.
 
-3. Enter `ALLOC F(ISRDDN) DA('TAYLJ25.ISRDDN.CB') SHR` from ISPF option 6 (and additonally add this to your logon allocations if required)
+3. Enter `ALLOC F(ISRDDN) DA('yourid.ISRDDN.CB') SHR` from ISPF option 6 (and additonally add this to your logon allocations if required)
 
 4. You can then enter `TSO ISRDDN` and type `B ACEE` to jump to your ACEE in storage.
 
