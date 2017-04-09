@@ -4,6 +4,6 @@
 
 3. Enter `ALLOC F(ISRDDN) DA('yourid.ISRDDN.CB') SHR` from ISPF option 6 (and additonally add this to your logon allocations if required)
 
-4. You can then enter `TSO ISRDDN` and type `B ACEE` to jump to your ACEE in storage.
+4. You can then enter `TSO ISRDDN` and type `B ACEE` to jump to your ACEE in storage etc.
 
 Process taken from [here](http://www.meerkatcomputerservices.com/mfblog/wp-content/uploads/2016/07/Browsing-MVS-Control-Blocks-Using-DDLIST.pdf)
